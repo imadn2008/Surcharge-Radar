@@ -1,0 +1,5 @@
+{
+  "name": "SurgeRadar Perth",
+  "description": "Live surge pricing map and navigation tool for rideshare drivers in Perth.",
+  "requestFramePermissions": ["geolocation"]
+}
